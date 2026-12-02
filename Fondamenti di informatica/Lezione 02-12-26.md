@@ -8,4 +8,4 @@ STRUTTURA SEQUENZIALE:
 STRUTTURA SELETTIVA:
 	Un tempo di esecuzione se la condizione è vera e un tempo se è falsa.
 STRUTTURA ITERATIVA:
-	
+	Le operazioni svolte $\cdot$ le iterazioni.
