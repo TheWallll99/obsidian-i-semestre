@@ -4,4 +4,5 @@ La complessità si esprime come una funzione che lega tempo o memoria alla dimen
 Per definire $T_{a}(n)$ è necessario definire un modello di costo, che ad esempio assegna un **costo unitario** a: Operazioni di confronto, Operazioni aritmetiche, Operazioni booleane.
 Attenzione però, l'unità indicata non è espressa in tempo, ma in termini di **passi di esecuzione**.
 STRUTTURA SEQUENZIALE:
-	Contare le 
+	Contare le operazioni che si fanno: (ognuna vale 1)
+STRUTTURA SE
