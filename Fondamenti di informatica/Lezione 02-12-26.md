@@ -5,4 +5,6 @@ Per definire $T_{a}(n)$ è necessario definire un modello di costo, che ad esemp
 Attenzione però, l'unità indicata non è espressa in tempo, ma in termini di **passi di esecuzione**.
 STRUTTURA SEQUENZIALE:
 	Contare le operazioni che si fanno: (ognuna vale 1)
-STRUTTURA SE
+STRUTTURA SELETTIVA:
+	Un tempo di esecuzione se la condizione è vera e un tempo se è falsa
+I
