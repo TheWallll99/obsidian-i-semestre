@@ -6,5 +6,6 @@ Ad ogni passo si cerca il minimo della parte ordinata: (In questo caso: 2)
 Il minimo si scambia con il primo elemento non ordinato: (2 con il 3: {2, 10, 45, 3, 50, 7, 9, 13})
 Si traccia un nuovo limite tra parte ordinata e disordinata, e si ripete il ciclo.
 ### INSERTION SORT:
-
+Considera il primo elemento sempre ordinato.
+Poi prende il primo elemento non ordinato, e lo confronta a ritroso con quelli ordinati.
 ### BUBBLE SORT:
