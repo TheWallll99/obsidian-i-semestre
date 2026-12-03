@@ -3,7 +3,7 @@ Su un array d'esempio di n=8 interi:
 {3, 10, 45, 2, 50, 7, 9, 13}
 ### SELECTION SORT:
 Ad ogni primo passo si cerca il minimo: (In questo caso: 2)
-
+Il minimo si scambia con il primo elemento non ordinato
 ### INSERTION SORT:
 
 ### BUBBLE SORT:
