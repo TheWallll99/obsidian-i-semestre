@@ -4,7 +4,7 @@ Su un array d'esempio di n=8 interi:
 ### SELECTION SORT:
 Ad ogni passo si cerca il minimo della parte ordinata: (In questo caso: 2)
 Il minimo si scambia con il primo elemento non ordinato: (2 con il 3: {2, 10, 45, 3, 50, 7, 9, 13})
-Si traccia un nuovo limite tra parte ordinata e disordinata, e si ripete il ciclo.
+Si traccia un nuovo limite tra parte ordinata e disordinata, e si ripete il ciclo. ({2, 10, })
 ### INSERTION SORT:
 
 ### BUBBLE SORT:
