@@ -8,5 +8,5 @@ Si traccia un nuovo limite tra parte ordinata e disordinata, e si ripete il cicl
 ### INSERTION SORT:
 Considera il primo elemento sempre ordinato.
 Poi prende il primo elemento non ordinato, e lo confronta a ritroso con quelli ordinati.
-Se quello pri
+Se quello prima è più grande si invertono
 ### BUBBLE SORT:
