@@ -1,1 +1,1 @@
-## Algoritmi di ordinamento non i
+## Algoritmi di ordinamento non ricorsivi
