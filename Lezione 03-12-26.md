@@ -1,8 +1,6 @@
 ## Algoritmi di ordinamento non ricorsivi
 
-### SELECTION SORT:
-a
-
+	### SELECTION SORT
 ### INSERTION SORT:
 
 ### BUBBLE SORT:
