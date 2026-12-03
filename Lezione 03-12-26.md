@@ -2,8 +2,8 @@
 Su un array d'esempio di n=8 interi:
 {3, 10, 45, 2, 50, 7, 9, 13}
 ### SELECTION SORT:
-Ad ogni primo passo si cerca il minimo della parte ordinata: (In questo caso: 2)
-Il minimo si scambia con il primo elemento non ordinato: (2 con il 3)
+Ad ogni passo si cerca il minimo della parte ordinata: (In questo caso: 2)
+Il minimo si scambia con il primo elemento non ordinato: (2 con il 3: {})
 Si traccia un nuovo limite tra parte ordinata e disordinata, e si ripete il ciclo.
 ### INSERTION SORT:
 
