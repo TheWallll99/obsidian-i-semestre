@@ -1,6 +1,6 @@
 ## Algoritmi di ordinamento non ricorsivi
 Su un array d'esempio di n=8 interi:
-{3, 10, 45, 2}
+{3, 10, 45, 2, 50, 7, 9, 13}
 ### SELECTION SORT:
 
 ### INSERTION SORT:
